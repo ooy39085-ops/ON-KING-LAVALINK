@@ -1,0 +1,11 @@
+# Local secrets / environment
+.env
+.env.*
+!.env.example
+application-local.yml
+
+# Runtime
+plugins/
+logs/
+*.log
+.DS_Store
